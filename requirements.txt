@@ -1,0 +1,6 @@
+marimo
+numpy
+scipy
+altair
+pandas
+pyarrow
